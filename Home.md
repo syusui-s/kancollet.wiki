@@ -1,3 +1,5 @@
+# Kancollet Wiki
+
 このWikiには、Kancolletに関する様々な情報を記載しています。
 
 + [設計理念](DesignPhilosophy) : Kancolletを作る上での設計理念
