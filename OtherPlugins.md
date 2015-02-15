@@ -14,7 +14,7 @@
 艦これのページを開くと、自動でKancolletを読み込んでくれる
 [Kancollet Autoloader](https://gist.github.com/syusui-s/8703407)を作りました。
 
-こUserscriptで実装されており、Chromeでは拡張機能ページで、
-FirefoxではGreasemonkeyを使うと利用できます。
-上記リンク先の右上の方にある__＜＞アイコン(ViewRaw)__を右クリックし、
-リンク先を保存し、各ブラウザの導入方法にしたがってインストールしてください。
+これは、Userscriptで実装されています。
+Chromeでは拡張機能ページから導入でき、FirefoxではGreasemonkeyを使うと導入できます。
+[このリンク](https://gist.github.com/syusui-s/8703407)の右上の方にある「Raw」ボタンを
+右クリックして「リンク先を保存」し、各ブラウザの導入方法にしたがってインストールしてください。
