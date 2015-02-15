@@ -1,0 +1,47 @@
+# ソフトウェア設計
+**注意**: ここに載っている情報は、最新のものではないかもしれません。
+
+Kancolletに関する全てのメソッドを内包するKancolletオブジェクトには、以下のリストのオブジェクトが格納される。
+一部のオブジェクトは、外部からアクセスできるようになっている。
+
+* Timer
+	+ // variables
+	+ .name - タイマの名前。画面に表示される。
+	+ .type - タイマの種別。遠征、入渠、工廠のうち、いずれかが文字列として保持される。
+	+ .id  - タイマの識別子。一桁の数字からなる。数値型。
+	+ .element - 自身のtd要素を保持する。createElementによってのみ設定されるべき。初期値はnull。
+	+ .time : p - 残り時間を文字列として保持する。
+	+ .endtime : p - 終了時間を日付データ(UnixTime)として保持する。
+	+ .showtime : p - 時間を表示するspan要素を保持。
+	+ .timer : p - setIntervalの識別子を保存する。数値型。
+	+ // methods
+	+ .constructor(name,type,id) - データを保持させる。
+	+ .startTimer() - setIntervalを新たに作り、タイマーを始動させる。
+	+ .stopTimer() - crearIntervalを用い、タイマーを停止させる。
+	+ .setTime() - .time, show_timeに時間を設定する。
+	+ .showTime() - show_time.textContentに対して、計算した残り時間を書き込む
+	+ .createElement() - td要素を作成し、.elementに代入する。返り値はtd要素。
+	+ .changeBGColor(key) - 指定されたキーの色にタイマーの背景色を変更する。
+	+ .changeOpacity(key) - 指定されたキーの透明度に変更する。
+* TimersTable
+	+ // variables
+	+ .timers - Timerの配列を扱う。typeとidで管理する連想配列。
+	+ .element - Table要素のノードを保存している変数
+	+ // methods
+	+ .constructor() - 引数は特に無く、セットすると、timersに{}が、elementにnullが代入される。
+	+ .addTimer(name,type,id) - 名前、タイマー種別、IDの順に入れると、タイマーが追加される
+	+ .removeTimer(type,id) - タイマーを削除する
+	+ .appendElement() - テーブル要素をHTML内に追加する
+* TimerSetting
+	+ // variables
+	+ .target_timer - 対象のタイマのノード（要素？）を保存する。
+	+ // methods
+	+ .setTargetTimer(obj) - 引数のtd要素から、設定対象のタイマを設定する。
+	+ .settingTimer() - 設定対象のタイマに値を設定する。
+* Preset - プリセットを格納しているObject
+	+ // methods
+	+ createDatalist
+
+* .create() - Kancolletがbody内に作成される
+* .remove() - Kancolletがbodyから削除される
+* .timers_table - TimersTableのオブジェクト
