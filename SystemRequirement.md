@@ -13,3 +13,4 @@ Kancolletは、HTML5の機能を多く使用しています。正常に動作さ
 | Google Chrome / Chromium    | ◎                                               | 29.0.1547.62 以降                             |
 | Mozilla Firefox             | △ （HTML5入力フォーム× 、プリセット一覧表示× ） | 23.0.1 以降                                   |
 | Microsoft Internet Exploror | ？                                              | 未確認のため不明。HTML5対応なら利用可能かも？ |
+| Microsoft Edge              | ×                                              | 20.10240.0.0で確認。動作するがブックマーク追加が困難。 |
