@@ -3,15 +3,16 @@
 ここでは、そのようなプラグインをいくつか紹介します。
 
 ## Kancollet for Chrome
-[@ABCanG1015](http://twitter.com/ABCanG1015)君が、
-[Kancollet for Chrome](http://abcang.net/chrome#kancollet_for_chrome)を作ってくれました。ありがとうございます！
+[Chrome Extensionとして使えるKancollet](https://github.com/syusui-s/kancollet-for-chrome)を用意しました。
+自動起動やバージョン選択の機能を搭載しています。
 
-こちらは、Chromeの拡張として実装されています。
-艦これのページを開くとアドレスバー右端にKancolletのアイコンが表示されます。
-ブックマークレットは使ってないという方は、ぜひ使っていただければと思います。
+ブックマークレットは使わないけど利用したいという方や
+毎回Kancolletを開くのが面倒な人は、ぜひ使っていただければと思います。
+
+※[@ABCanG1015](http://twitter.com/ABCanG1015)君が作ってくれたものの魔改造版です。
 
 ## Kancollet Autoloader
-艦これのページを開くと、自動でKancolletを読み込んでくれる
+艦これのページを開くと、自動でKancolletを起動してくれる
 [Kancollet Autoloader](https://gist.github.com/syusui-s/8703407)を作りました。
 
 これは、Userscriptで実装されています。
