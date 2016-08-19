@@ -6,6 +6,7 @@ Kancolletは、HTML5の機能を多く使用しています。正常に動作さ
 * `<input list>`に対応していること
 * `<datalist>`に対応していること
 * `<audio>`に対応しており、JavaScript側で`window.Audio`が利用可能なこと
+* 当たり前だけど、Cookieを利用できること
 
 ## ブラウザ対応
 | ブラウザ                    | 対応状況                                        | 対応バージョン                                |
