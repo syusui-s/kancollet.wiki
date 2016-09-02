@@ -2,7 +2,7 @@
 ブックマークから起動して使うことが面倒な方や普段ブックマークレットを使わない方のために、
 ブラウザの拡張機能として利用できるプラグイン版を開発しました。
 
-## [Kancollet for Chrome]((https://github.com/syusui-s/kancollet-for-chrome)
+## [Kancollet for Chrome](https://github.com/syusui-s/kancollet-for-chrome)
 Chrome Extensionとして使えるKancolletです。
 艦これのページで自動起動する機能やバージョン選択の機能を搭載しています。常駐しないため、重くなる心配もありません。
 Chromeを使用されている方におすすめです。
