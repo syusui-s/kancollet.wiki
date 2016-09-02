@@ -4,12 +4,10 @@
 
 ## Kancollet for Chrome
 [Chrome Extensionとして使えるKancollet](https://github.com/syusui-s/kancollet-for-chrome)を用意しました。
-自動起動やバージョン選択の機能を搭載しています。
+艦これのページで自動起動する機能やバージョン選択の機能を搭載しています。常駐しないため、重くなる心配もありません。
+Chromeを使用されている方におすすめです。
 
-ブックマークレットは使わないけど利用したいという方や
-毎回Kancolletを開くのが面倒な人は、ぜひ使っていただければと思います。
-
-※[@ABCanG1015](http://twitter.com/ABCanG1015)君が作ってくれたものの魔改造版です。
+Special Thanks: これは、昔に[@ABCanG1015](http://twitter.com/ABCanG1015)君が作ってくれたものの魔改造版です。
 
 ## Kancollet Autoloader
 艦これのページを開くと、自動でKancolletを起動してくれる
