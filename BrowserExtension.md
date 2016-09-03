@@ -1,6 +1,6 @@
-# プラグイン版
+# ブラウザ拡張機能版
 ブックマークから起動して使うことが面倒な方や普段ブックマークレットを使わない方のために、
-ブラウザの拡張機能として利用できるプラグイン版を開発しました。
+ブラウザの拡張機能として利用できるKancolletを開発しました。動作としては、普通のKancolletと同じです。
 
 ## [Kancollet for Chrome](https://github.com/syusui-s/kancollet-for-chrome)
 Chrome Extensionとして使えるKancolletです。
